@@ -41,7 +41,7 @@ export const About: React.FC = () => {
   if (loading) {
     return (
       <div className="min-h-[60vh] flex items-center justify-center">
-        <span className="material-symbols-outlined text-primary text-5xl animate-spin">sync</span>
+        <span className="material-symbols-outlined text-primary text-6xl animate-spin">sync</span>
       </div>
     );
   }
