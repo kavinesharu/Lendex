@@ -1,0 +1,87 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  password  String
+  role      String   @default("ADMIN")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Page {
+  id              String        @id @default(uuid())
+  title           String
+  slug            String        @unique
+  metaTitle       String?
+  metaDescription String?
+  status          String        @default("PUBLISHED") // DRAFT, PUBLISHED
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  sections        PageSection[]
+}
+
+model PageSection {
+  id         String   @id @default(uuid())
+  pageId     String
+  page       Page     @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  type       String   // hero, features, cta, faq, cards, image_text, text_block
+  title      String?
+  subtitle   String?
+  content    String?  @db.Text
+  image      String?
+  buttonText String?
+  buttonUrl  String?
+  settings   Json?    // custom configs (e.g. testimonial arrays, step details, pricing info)
+  sortOrder  Int      @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
+
+model Blog {
+  id            String    @id @default(uuid())
+  title         String
+  slug          String    @unique
+  excerpt       String?   @db.Text
+  content       String    @db.Text
+  featuredImage String?
+  status        String    @default("DRAFT") // DRAFT, PUBLISHED
+  publishedAt   DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model ContactSubmission {
+  id        String   @id @default(uuid())
+  name      String
+  email     String
+  phone     String?
+  message   String   @db.Text
+  createdAt DateTime @default(now())
+}
+
+model Media {
+  id        String   @id @default(uuid())
+  filename  String
+  url       String
+  type      String   // e.g. "image/png"
+  createdAt DateTime @default(now())
+}
+
+model MenuItem {
+  id        String   @id @default(uuid())
+  label     String
+  url       String
+  sortOrder Int      @default(0)
+  status    String   @default("PUBLISHED") // DRAFT, PUBLISHED
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

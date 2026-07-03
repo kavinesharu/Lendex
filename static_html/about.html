@@ -1,0 +1,541 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>About Us | Lendex USA - Your Business Growth Partner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+			vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(230, 235, 241, 0.5);
+        }
+        .hero-pattern {
+            background-color: #f7fafd;
+            background-image: radial-gradient(#0a2540 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.4;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#de2c3c",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#1a2434",
+                        "surface-container-low": "#f1f4f7",
+                        "primary-fixed": "#d2e4ff",
+                        "background": "#f7fafd",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b0c8eb",
+                        "on-primary-fixed": "#001c37",
+                        "tertiary": "#050e1d",
+                        "surface-tint": "#49607e",
+                        "surface-container": "#ebeef1",
+                        "surface-dim": "#d7dadd",
+                        "on-tertiary-container": "#818b9f",
+                        "tertiary-fixed-dim": "#bdc7dc",
+                        "secondary-fixed-dim": "#ffb3b1",
+                        "primary": "#000f22",
+                        "on-secondary-fixed": "#410007",
+                        "secondary-fixed": "#ffdad8",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3d4759",
+                        "on-secondary-container": "#fffbff",
+                        "surface-container-highest": "#e0e3e6",
+                        "secondary": "#ba0627",
+                        "inverse-on-surface": "#eef1f4",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e0e3e6",
+                        "surface": "#f7fafd",
+                        "outline-variant": "#c4c6ce",
+                        "surface-bright": "#f7fafd",
+                        "on-primary-container": "#768dad",
+                        "on-background": "#181c1e",
+                        "outline": "#74777e",
+                        "on-tertiary-fixed": "#121c2b",
+                        "on-surface": "#181c1e",
+                        "inverse-surface": "#2d3133",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#d9e3f9",
+                        "on-secondary-fixed-variant": "#92001b",
+                        "primary-container": "#0a2540",
+                        "surface-container-high": "#e5e8eb",
+                        "on-surface-variant": "#43474d",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#314865",
+                        "inverse-primary": "#b0c8eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "stack-xl": "64px",
+                        "margin-desktop": "48px",
+                        "stack-md": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest shadow-sm border-b border-outline-variant transition-all duration-300 glass-header h-20">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<!-- Logo Area -->
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3 active:opacity-80 transition-opacity" href="index.html">
+<img alt="Lendex USA Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQkQMFnSsg-jPTkWI3kg1cfortuBHsRbMaJSVg57edONjVCyWT9oEzyn68akvO181WGJvnqqzL5VEEl7563cHMSFMr1Os5Zrk7Ez1U3K7HOowRU_aEMdOoUmJ7uW_602Zr-KwEgIkJaIFYlgvpY62SX0_1imO0q2rv73fVFmLWiOoXKvAsGwBCyH0rA_XGbyPkLfjVAI1ztkdLINo2R2bx6OAavfnvFvgqTThyVOJsgvbq_GTHuCD_JZj0ZQboxNEerNd3E7tDgNaB">
+
+</a>
+</div>
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-gutter">
+<!-- Home -->
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200 cursor-pointer" href="index.html">
+    Home
+</a>
+
+<!-- About (Active) -->
+<a class="font-label-md text-label-md text-primary border-b-2 border-secondary font-semibold pb-1 cursor-pointer transition-colors duration-200" href="about.html">
+    About
+</a>
+<!-- Services Dropdown -->
+<div class="relative nav-dropdown h-full flex items-center group">
+<button class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200 cursor-pointer">
+                        Services
+                        <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<!-- Dropdown Menu -->
+<div class="dropdown-menu absolute top-[calc(100%-8px)] left-0 w-64 bg-surface border border-outline-variant shadow-xl rounded-lg opacity-0 visibility-hidden transform -translate-y-2 py-2 z-[60]">
+<a class="flex items-center px-4 py-3 hover:bg-surface-container-high transition-colors text-on-surface" href="sba.html">
+<span class="material-symbols-outlined mr-3 text-primary">account_balance</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md">SBA Loans</span>
+<span class="text-[10px] text-on-surface-variant leading-tight">Small Business Administration</span>
+</div>
+</a>
+<a class="flex items-center px-4 py-3 hover:bg-surface-container-high transition-colors text-on-surface" href="franchise.html">
+<span class="material-symbols-outlined mr-3 text-primary">storefront</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md">Franchise Solutions</span>
+<span class="text-[10px] text-on-surface-variant leading-tight">Growth &amp; Operations Capital</span>
+</div>
+</a>
+<a class="flex items-center px-4 py-3 hover:bg-surface-container-high transition-colors text-on-surface" href="membership.html">
+<span class="material-symbols-outlined mr-3 text-primary">verified</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md">Membership Plans</span>
+<span class="text-[10px] text-on-surface-variant leading-tight">Institutional Tier Access</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Blog -->
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200 cursor-pointer" href="blog.html">
+                    Blog
+                </a>
+<!-- Contact -->
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-200 cursor-pointer" href="contact.html">
+                    Contact
+                </a>
+</nav>
+<!-- Trailing Action -->
+<div class="flex items-center gap-4">
+<button class="hidden lg:flex items-center gap-2 px-6 py-2.5 bg-secondary text-white rounded-lg font-label-md text-label-md shadow-sm hover:bg-opacity-90 hover:shadow-md active:scale-95 transition-all duration-200 cursor-pointer">
+                    Free Consultation
+                </button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors cursor-pointer" onclick="toggleMobileNav()">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<div class="fixed inset-0 z-[100] bg-black/50 opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" id="mobile-nav">
+<div class="absolute inset-y-0 right-0 w-72 bg-surface shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col p-6" id="mobile-nav-panel">
+<div class="flex justify-between items-center mb-8">
+<span class="font-headline-sm text-primary font-bold">Menu</span>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors" onclick="toggleMobileNav()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 font-label-md hover:bg-surface-container-low rounded-lg transition-colors" href="index.html">
+    <span class="material-symbols-outlined">home</span>
+    Home
+</a>
+
+<a class="flex items-center gap-3 bg-primary-fixed text-on-primary-fixed rounded-lg px-4 py-3 font-label-md" href="about.html">
+    <span class="material-symbols-outlined">info</span>
+    About
+</a>
+<!-- Mobile Services Submenu -->
+<div class="flex flex-col">
+<button class="flex items-center justify-between gap-3 text-on-surface-variant px-4 py-3 font-label-md hover:bg-surface-container-low rounded-lg transition-colors w-full" onclick="toggleSubmenu('mobile-services')">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">account_balance</span>
+                            Services
+                        </div>
+<span class="material-symbols-outlined" id="submenu-icon">expand_more</span>
+</button>
+<div class="hidden flex-col pl-10 gap-1 mt-1" id="mobile-services">
+<a class="py-2 text-on-surface-variant font-body-sm hover:text-secondary" href="sba.html">SBA Loans</a>
+<a class="py-2 text-on-surface-variant font-body-sm hover:text-secondary" href="franchise.html">Franchise Solutions</a>
+<a class="py-2 text-on-surface-variant font-body-sm hover:text-secondary" href="membership.html">Membership Plans</a>
+</div>
+</div>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 font-label-md hover:bg-surface-container-low rounded-lg transition-colors" href="blog.html">
+<span class="material-symbols-outlined">article</span>
+                    Blog
+                </a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 font-label-md hover:bg-surface-container-low rounded-lg transition-colors" href="contact.html">
+<span class="material-symbols-outlined">mail</span>
+                    Contact
+                </a>
+</nav>
+<div class="mt-auto pt-6">
+<button class="w-full py-4 bg-secondary text-white rounded-lg font-label-md shadow-md active:opacity-90">
+                    Free Consultation
+                </button>
+</div>
+</div>
+</div>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative py-stack-xl overflow-hidden">
+<div class="absolute inset-0 hero-pattern z-0"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block py-1 px-3 bg-primary-container text-on-primary-container rounded-full text-label-sm font-label-sm mb-stack-md">
+                        Institutional Trust • Financial Precision
+                    </span>
+<h1 class="font-headline-xl text-headline-xl text-primary mb-stack-md">About Lendex USA</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Connecting businesses with funding, franchise opportunities, and long-term growth solutions. We bridge the gap between ambition and execution.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Company Overview -->
+<section class="py-stack-xl bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-xl items-center">
+<div class="relative rounded-xl overflow-hidden aspect-video shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A professional high-end corporate office interior with sleek glass partitions and a view of a modern metropolitan skyline at dusk. The lighting is cool and professional with a palette of deep blues and subtle crimson accents, reflecting an atmosphere of institutional stability and financial authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1CGbFtuElx8FuTs3B0aS-QgX6dwEoecqlEoG_9hrcOV5eDKpl0hkxOn_nR_k-W_75XYLpfNblM7lLkOPxMAwURhzBB0Kx_Nxg55e5_-4-58re5ehnJ4xe0jIQ6jVXS5NLqcbIBAe0lX_RQz_Jl_OmRDz5eZ3E5pk_Y1bonOVa7P9MwFPoc7lx-XWEdIU93TW1nJh78QoQ0MhpomV8ufQxiWS8GWUGFxBHKRSZL-ZjJyGxm0h80u1SOGDJi2UsRgXfRX9iUp51ez8">
+</div>
+<div class="space-y-stack-md">
+<h2 class="font-headline-lg text-headline-lg text-primary">Your Strategic Intermediary</h2>
+<p class="text-on-surface-variant leading-relaxed">
+                            Lendex USA acts as a premier broker and intermediary, specializing in the intricate landscape of business finance and expansion. We don't just provide options; we provide a curated path to success.
+                        </p>
+<p class="text-on-surface-variant leading-relaxed">
+                            Our team provides full-service support, managing everything from complex documentation for SBA loans to identifying the perfect franchise partnership. We combine the reliability of a traditional bank with the agility of a modern fintech platform to ensure your growth is never stalled by red tape.
+                        </p>
+<div class="pt-stack-md flex gap-stack-lg">
+<div class="flex flex-col">
+<span class="font-headline-md text-secondary">$500M+</span>
+<span class="text-label-sm text-on-surface-variant uppercase tracking-wider">Capital Secured</span>
+</div>
+<div class="w-px bg-outline-variant h-full self-stretch"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-secondary">2.5k+</span>
+<span class="text-label-sm text-on-surface-variant uppercase tracking-wider">Clients Assisted</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision -->
+<section class="py-stack-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<!-- Mission -->
+<div class="bg-white p-10 rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] border-t-4 border-secondary">
+<div class="mb-stack-md text-secondary">
+<span class="material-symbols-outlined text-4xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-md">Our Mission</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            To simplify business funding and growth by providing end-to-end support with transparency and trust. We believe that every entrepreneur deserves a clear, unobstructed path to their goals.
+                        </p>
+</div>
+<!-- Vision -->
+<div class="bg-white p-10 rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] border-t-4 border-primary">
+<div class="mb-stack-md text-primary">
+<span class="material-symbols-outlined text-4xl" data-icon="visibility">visibility</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-md">Our Vision</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            To become a leading business enablement partner for entrepreneurs across the United States, fostering a landscape where professional capital is accessible and growth is predictable.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Core Expertise (Bento Grid) -->
+<section class="py-stack-xl bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-stack-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Our Core Expertise</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Specialized solutions designed to handle the complexities of modern business scaling.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<!-- Column 1 -->
+<div class="group p-8 bg-white border border-outline-variant rounded-xl hover:shadow-[0px_12px_24px_rgba(10,37,64,0.1)] transition-all duration-300">
+<div class="w-12 h-12 bg-surface-container-low text-primary flex items-center justify-center rounded-lg mb-stack-md group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-stack-sm">SBA Loan Assistance</h4>
+<p class="text-on-surface-variant mb-stack-md text-sm">Navigating government-backed funding with precision and expert documentation management.</p>
+<ul class="space-y-2 text-label-sm text-on-surface">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary" data-icon="check_circle">check_circle</span> 7(a) &amp; 504 Programs</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary" data-icon="check_circle">check_circle</span> Paperwork Optimization</li>
+</ul>
+</div>
+<!-- Column 2 -->
+<div class="group p-8 bg-white border border-outline-variant rounded-xl hover:shadow-[0px_12px_24px_rgba(10,37,64,0.1)] transition-all duration-300">
+<div class="w-12 h-12 bg-surface-container-low text-primary flex items-center justify-center rounded-lg mb-stack-md group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-stack-sm">Franchise Business Setup Support</h4>
+<p class="text-on-surface-variant mb-stack-md text-sm">Identifying and securing franchise opportunities that align with your local market and financial profile.</p>
+<ul class="space-y-2 text-label-sm text-on-surface">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary" data-icon="check_circle">check_circle</span> Brand Matching</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary" data-icon="check_circle">check_circle</span> Operational Insights</li>
+</ul>
+</div>
+<!-- Column 3 -->
+<div class="group p-8 bg-white border border-outline-variant rounded-xl hover:shadow-[0px_12px_24px_rgba(10,37,64,0.1)] transition-all duration-300">
+<div class="w-12 h-12 bg-surface-container-low text-primary flex items-center justify-center rounded-lg mb-stack-md group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-stack-sm">Growth Membership</h4>
+<p class="text-on-surface-variant mb-stack-md text-sm">Ongoing advisory and membership plans to maintain momentum after the initial funding is secured.</p>
+<ul class="space-y-2 text-label-sm text-on-surface">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary" data-icon="check_circle">check_circle</span> Monthly Strategy Calls</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary" data-icon="check_circle">check_circle</span> Risk Assessment</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust & Credibility -->
+<section class="py-stack-xl bg-primary-container text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row items-center justify-between gap-stack-xl">
+<div class="md:w-1/2">
+<h2 class="font-headline-lg text-headline-lg mb-stack-md">A Foundation of Professionalism</h2>
+<p class="text-on-primary-container leading-relaxed mb-stack-lg">
+                            We operate with the understanding that your business is your legacy. Our end-to-end service ensures no detail is overlooked, from the first consultation to the final closing.
+                        </p>
+<div class="grid grid-cols-2 gap-stack-md">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="verified">verified</span>
+<span class="font-label-md">Certified Brokers</span>
+</div>
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="speed">speed</span>
+<span class="font-label-md">Rapid Processing</span>
+</div>
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="gavel">gavel</span>
+<span class="font-label-md">Legal Transparency</span>
+</div>
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="support_agent">support_agent</span>
+<span class="font-label-md">Dedicated Support</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/3 p-8 bg-white/10 backdrop-blur-md rounded-2xl border border-white/20">
+<blockquote class="italic text-lg mb-stack-md">
+                            "Lendex USA took the complexity out of our SBA application. They were professional, responsive, and truly felt like a partner in our success."
+                        </blockquote>
+<div class="flex items-center gap-stack-md">
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center font-bold text-white">JD</div>
+<div>
+<p class="font-bold">Jonathan Davis</p>
+<p class="text-xs opacity-70">CEO, Apex Logistics</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-xl">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="bg-secondary rounded-2xl p-stack-xl text-center relative overflow-hidden"><div class="absolute inset-0 z-0 opacity-10 pointer-events-none"><img alt="Background pattern" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1CGbFtuElx8FuTs3B0aS-QgX6dwEoecqlEoG_9hrcOV5eDKpl0hkxOn_nR_k-W_75XYLpfNblM7lLkOPxMAwURhzBB0Kx_Nxg55e5_-4-58re5ehnJ4xe0jIQ6jVXS5NLqcbIBAe0lX_RQz_Jl_OmRDz5eZ3E5pk_Y1bonOVa7P9MwFPoc7lx-XWEdIU93TW1nJh78QoQ0MhpomV8ufQxiWS8GWUGFxBHKRSZL-ZjJyGxm0h80u1SOGDJi2UsRgXfRX9iUp51ez8"></div>
+<div class="relative z-10">
+<h2 class="font-headline-xl text-white mb-stack-md">Ready to scale your business?</h2>
+<p class="text-white/80 max-w-xl mx-auto mb-stack-lg font-body-lg">
+                            Take the first step toward secured funding and expert business growth support. Your professional future starts with a conversation.
+                        </p>
+<button class="bg-white text-secondary px-10 py-4 rounded-lg font-bold text-headline-md shadow-lg hover:scale-105 transition-transform active:scale-95">
+                            Book a Free Consultation
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="w-full py-stack-xl px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-[1.8fr_1fr_1fr_1fr] gap-gutter">
+<div class="space-y-6">
+<div class="h-10"><img alt="Lendex USA Logo" class="h-full w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr3n4RC65rDiHRVfk6dvOec7LyVoRpKXTObYAH5CsMrMo5lCgYs4XW3L_IQwgHJ-9Text2u5SxJw6Rl22SAABn3Js7ulLphhA8oJ7tS2kWw2PjVVG-zE5patJVpQFkFuC39vnjhdCgU5hTgqEGTSnJ1qwymE8tKxgOWXyaIVi2mE-y2JFJtXgWeEAlPLI4_AFDLPyHv-5-1EyBFNazk4IeWTPTMdTJc_Wx1Y57-mJb65EpWFRox-9t9h3eYtEO5iUmR9DraV4__AY"></div>
+<p class="text-on-primary-container text-body-md">Your premier bridge between ambition and financial execution. Expert SBA brokerage and business setup.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-on-primary-container flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-on-primary-container flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-lg mb-6">Services</h5>
+<ul class="space-y-4">
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">SBA Loans</a></li>
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">Franchise Setup</a></li>
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">Growth Membership</a></li>
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">Business Reports</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-lg mb-6">Company</h5>
+<ul class="space-y-4">
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">About Us</a></li>
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">Contact Us</a></li>
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-primary-container hover:text-secondary-fixed-dim hover:underline transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-bold text-lg">Stay Informed</h5>
+<p class="text-on-primary-container text-sm">Subscribe to our newsletter for market insights.</p>
+<div class="relative flex items-center">
+<input class="w-full bg-white/10 border border-white/20 rounded-full py-2.5 px-4 text-sm text-white placeholder:text-white/50 focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Email" type="email">
+<button class="absolute right-1 bg-white text-primary px-4 py-1.5 rounded-full font-bold text-sm hover:bg-secondary hover:text-white transition-colors">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="border-t border-on-primary-container/20 py-8 px-margin-desktop max-w-container-max mx-auto">
+<p class="text-center font-label-sm text-label-sm text-on-primary-container">© 2026 Lendex USA. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        
+    </script>
+
+<script>
+        function toggleMobileNav() {
+            const overlay = document.getElementById('mobile-nav');
+            const panel = document.getElementById('mobile-nav-panel');
+            const isOpening = overlay.classList.contains('opacity-0');
+
+            if (isOpening) {
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+                panel.classList.remove('translate-x-full');
+            } else {
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                panel.classList.add('translate-x-full');
+            }
+        }
+
+        function toggleSubmenu(id) {
+            const submenu = document.getElementById(id);
+            const icon = document.getElementById('submenu-icon');
+            const isHidden = submenu.classList.contains('hidden');
+
+            if (isHidden) {
+                submenu.classList.remove('hidden');
+                submenu.classList.add('flex');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                submenu.classList.add('hidden');
+                submenu.classList.remove('flex');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('py-2');
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('py-2');
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+
+
+
+
+
+
+</body></html>

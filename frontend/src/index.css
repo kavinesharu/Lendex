@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+.btn-primary-gradient {
+  background: linear-gradient(135deg, #de2c3c 0%, #ba0627 100%);
+  box-shadow: 0 4px 14px 0 rgba(222, 44, 60, 0.39);
+}
+
+.btn-primary-gradient:hover {
+  box-shadow: 0 6px 20px rgba(222, 44, 60, 0.45);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.tech-border {
+  border: 1px solid rgba(116, 119, 126, 0.2);
+  position: relative;
+}
+
+.tech-border::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: 10px;
+  height: 10px;
+  border-top: 2px solid #de2c3c;
+  border-right: 2px solid #de2c3c;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.grid-pattern {
+  background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.hero-pattern {
+  background-color: #f7fafd;
+  background-image: radial-gradient(#0a2540 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  opacity: 0.4;
+}
+
+/* Nav Menu Dropdowns */
+.nav-dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu {
+  transition: all 0.2s ease-in-out;
+  pointer-events: none;
+}
+
+.nav-dropdown:hover .dropdown-menu {
+  pointer-events: auto;
+}
